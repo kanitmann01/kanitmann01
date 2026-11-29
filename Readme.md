@@ -111,7 +111,8 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 65 commits
+- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 74 commits
+- [kanitmann01/kanitmann01](https://github.com/kanitmann01/kanitmann01) — 4 commits
 <!-- COMMITS_END -->
 
 ---
@@ -122,18 +123,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #385 from kanitmann01/feat/032-4-generated-plugin](https://github.com/kanitmann01/agent-desk/commit/5a09b3e)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #384 from kanitmann01/feat/032-3-spa-bundle](https://github.com/kanitmann01/agent-desk/commit/3b2cce2)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #377 from kanitmann01/feat/wave1-04-falsify](https://github.com/kanitmann01/agent-desk/commit/65d38e9)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #381 from kanitmann01/feat/wave1-03-anomaly](https://github.com/kanitmann01/agent-desk/commit/bcfa581)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #376 from kanitmann01/feat/wave1-02-snapshots](https://github.com/kanitmann01/agent-desk/commit/52ddc77)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #374 from kanitmann01/feat/wave1-01-provenance](https://github.com/kanitmann01/agent-desk/commit/cd2d481)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #373 from kanitmann01/feat/wave1-planning](https://github.com/kanitmann01/agent-desk/commit/a33ed13)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #387 from kanitmann01/feat/032-2-server-surfaces](https://github.com/kanitmann01/agent-desk/commit/f8c568e)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #382 from kanitmann01/feat/032-1b-guard](https://github.com/kanitmann01/agent-desk/commit/51a1ef7)
-- 🔨 **Nov 27, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #375 from kanitmann01/feat/032-1a-name-contract](https://github.com/kanitmann01/agent-desk/commit/141a943)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-6: Proof: gate, evidence and the delivered status (#418)](https://github.com/kanitmann01/agent-desk/commit/8d21007)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-5 follow-up: why plugin.create is not ask-first (#417)](https://github.com/kanitmann01/agent-desk/commit/4600975)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-5: The desk makes its own plugin (#415)](https://github.com/kanitmann01/agent-desk/commit/2d46267)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-3: Custom fills (#414)](https://github.com/kanitmann01/agent-desk/commit/6f9bf68)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-2: The fill works without AI (#413)](https://github.com/kanitmann01/agent-desk/commit/494e9b0)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-4: The door on every route, and availability that explains itself (#412)](https://github.com/kanitmann01/agent-desk/commit/0219de2)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #399 from kanitmann01/ticket/031-2-followup](https://github.com/kanitmann01/agent-desk/commit/cc796cc)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: 034-1: Every walk finishes (the resolver mirrors the fold rule) (#410)](https://github.com/kanitmann01/agent-desk/commit/bf92a62)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #407 from kanitmann01/docs/audit-5-rewalk](https://github.com/kanitmann01/agent-desk/commit/e2294fa)
+- 🔨 **Nov 28, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #398 from kanitmann01/ticket/031-2-tracer-role](https://github.com/kanitmann01/agent-desk/commit/6dbde14)
 
-*Last updated: 2026-11-28 03:44 UTC*
+*Last updated: 2026-11-29 00:07 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
