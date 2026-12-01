@@ -111,7 +111,7 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 86 commits
+- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 96 commits
 - [kanitmann01/kanitmann01](https://github.com/kanitmann01/kanitmann01) — 4 commits
 <!-- COMMITS_END -->
 
@@ -123,18 +123,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #476 from kanitmann01/integration/2026-11-29-surgical](https://github.com/kanitmann01/agent-desk/commit/1050250)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #477 from kanitmann01/feat/public-distribution](https://github.com/kanitmann01/agent-desk/commit/6c0a9bd)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #457 from kanitmann01/feat/backlog-batch](https://github.com/kanitmann01/agent-desk/commit/3c34439)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #456 from kanitmann01/feat/code-surface-cleanup](https://github.com/kanitmann01/agent-desk/commit/63d7068)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #452 from kanitmann01/ticket/030-8-walk](https://github.com/kanitmann01/agent-desk/commit/cbcf128)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #451 from kanitmann01/feat/hermes-wave2](https://github.com/kanitmann01/agent-desk/commit/81c01dd)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #450 from kanitmann01/ticket/030-7-dialogs](https://github.com/kanitmann01/agent-desk/commit/aedafa8)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #449 from kanitmann01/ticket/031-8-proof](https://github.com/kanitmann01/agent-desk/commit/2249bba)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #447 from kanitmann01/ticket/030-5-memory-waits](https://github.com/kanitmann01/agent-desk/commit/5d523e6)
-- 🔨 **Nov 29, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #448 from kanitmann01/ticket/030-6-background](https://github.com/kanitmann01/agent-desk/commit/9f4c258)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #572 from kanitmann01/fix/assistant-stream-import](https://github.com/kanitmann01/agent-desk/commit/9ac561b)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #571 from kanitmann01/fix/prep-prefill-question](https://github.com/kanitmann01/agent-desk/commit/30825dd)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #570 from kanitmann01/fix/pipeline-diff-each-refresh](https://github.com/kanitmann01/agent-desk/commit/187b9d7)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #560 from kanitmann01/fix/learns-you](https://github.com/kanitmann01/agent-desk/commit/ca54625)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #565 from kanitmann01/fix/deck-async](https://github.com/kanitmann01/agent-desk/commit/d3cb372)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #545 from kanitmann01/fix/mvp-audit-wave-2](https://github.com/kanitmann01/agent-desk/commit/5727775)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #556 from kanitmann01/fix/deck-titles](https://github.com/kanitmann01/agent-desk/commit/be4dc32)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #540 from kanitmann01/fix/more-info](https://github.com/kanitmann01/agent-desk/commit/0716c26)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #536 from kanitmann01/fix/errors-settings-copy](https://github.com/kanitmann01/agent-desk/commit/950811a)
+- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #532 from kanitmann01/fix/askbar-answer](https://github.com/kanitmann01/agent-desk/commit/68b5339)
 
-*Last updated: 2026-11-30 00:07 UTC*
+*Last updated: 2026-12-01 00:08 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
