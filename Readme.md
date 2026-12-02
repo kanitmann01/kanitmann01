@@ -123,6 +123,7 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
+- 🔨 **Dec 01, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #592 from kanitmann01/wiring/surgical](https://github.com/kanitmann01/agent-desk/commit/c07389c)
 - 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #572 from kanitmann01/fix/assistant-stream-import](https://github.com/kanitmann01/agent-desk/commit/9ac561b)
 - 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #571 from kanitmann01/fix/prep-prefill-question](https://github.com/kanitmann01/agent-desk/commit/30825dd)
 - 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #570 from kanitmann01/fix/pipeline-diff-each-refresh](https://github.com/kanitmann01/agent-desk/commit/187b9d7)
@@ -132,9 +133,8 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 - 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #556 from kanitmann01/fix/deck-titles](https://github.com/kanitmann01/agent-desk/commit/be4dc32)
 - 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #540 from kanitmann01/fix/more-info](https://github.com/kanitmann01/agent-desk/commit/0716c26)
 - 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #536 from kanitmann01/fix/errors-settings-copy](https://github.com/kanitmann01/agent-desk/commit/950811a)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #532 from kanitmann01/fix/askbar-answer](https://github.com/kanitmann01/agent-desk/commit/68b5339)
 
-*Last updated: 2026-12-01 00:08 UTC*
+*Last updated: 2026-12-02 00:08 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
