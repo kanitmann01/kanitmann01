@@ -111,8 +111,7 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 96 commits
-- [kanitmann01/kanitmann01](https://github.com/kanitmann01/kanitmann01) — 4 commits
+- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 100 commits
 <!-- COMMITS_END -->
 
 ---
@@ -123,18 +122,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 01, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #592 from kanitmann01/wiring/surgical](https://github.com/kanitmann01/agent-desk/commit/c07389c)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #572 from kanitmann01/fix/assistant-stream-import](https://github.com/kanitmann01/agent-desk/commit/9ac561b)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #571 from kanitmann01/fix/prep-prefill-question](https://github.com/kanitmann01/agent-desk/commit/30825dd)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #570 from kanitmann01/fix/pipeline-diff-each-refresh](https://github.com/kanitmann01/agent-desk/commit/187b9d7)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #560 from kanitmann01/fix/learns-you](https://github.com/kanitmann01/agent-desk/commit/ca54625)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #565 from kanitmann01/fix/deck-async](https://github.com/kanitmann01/agent-desk/commit/d3cb372)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #545 from kanitmann01/fix/mvp-audit-wave-2](https://github.com/kanitmann01/agent-desk/commit/5727775)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #556 from kanitmann01/fix/deck-titles](https://github.com/kanitmann01/agent-desk/commit/be4dc32)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #540 from kanitmann01/fix/more-info](https://github.com/kanitmann01/agent-desk/commit/0716c26)
-- 🔨 **Nov 30, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #536 from kanitmann01/fix/errors-settings-copy](https://github.com/kanitmann01/agent-desk/commit/950811a)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #677 from kanitmann01/docs/037-607-walk-proof](https://github.com/kanitmann01/agent-desk/commit/4d94592)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #675 from kanitmann01/ticket/038-12-walk-proof](https://github.com/kanitmann01/agent-desk/commit/0544a5e)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #673 from kanitmann01/ticket/038-10-loop-artifact](https://github.com/kanitmann01/agent-desk/commit/8eda893)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #672 from kanitmann01/ticket/039-9-prepared-deck](https://github.com/kanitmann01/agent-desk/commit/df9461e)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #671 from kanitmann01/ticket/039-8-marked-slides](https://github.com/kanitmann01/agent-desk/commit/9adea82)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #669 from kanitmann01/ticket/038-9-card-contract](https://github.com/kanitmann01/agent-desk/commit/d63a2d7)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #670 from kanitmann01/ticket/037-15-noscript](https://github.com/kanitmann01/agent-desk/commit/0f1baa6)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #668 from kanitmann01/ticket/039-7-speaker-notes](https://github.com/kanitmann01/agent-desk/commit/6f115b3)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #667 from kanitmann01/ticket/038-8-plugin-grid](https://github.com/kanitmann01/agent-desk/commit/615097c)
+- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #666 from kanitmann01/ticket/037-10-mail-served](https://github.com/kanitmann01/agent-desk/commit/eab0820)
 
-*Last updated: 2026-12-07 00:07 UTC*
+*Last updated: 2026-12-08 00:06 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
