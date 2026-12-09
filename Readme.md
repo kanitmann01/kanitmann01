@@ -111,7 +111,7 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/agent-desk](https://github.com/kanitmann01/agent-desk) — 100 commits
+- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 100 commits
 <!-- COMMITS_END -->
 
 ---
@@ -122,18 +122,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #677 from kanitmann01/docs/037-607-walk-proof](https://github.com/kanitmann01/agent-desk/commit/4d94592)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #675 from kanitmann01/ticket/038-12-walk-proof](https://github.com/kanitmann01/agent-desk/commit/0544a5e)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #673 from kanitmann01/ticket/038-10-loop-artifact](https://github.com/kanitmann01/agent-desk/commit/8eda893)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #672 from kanitmann01/ticket/039-9-prepared-deck](https://github.com/kanitmann01/agent-desk/commit/df9461e)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #671 from kanitmann01/ticket/039-8-marked-slides](https://github.com/kanitmann01/agent-desk/commit/9adea82)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #669 from kanitmann01/ticket/038-9-card-contract](https://github.com/kanitmann01/agent-desk/commit/d63a2d7)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #670 from kanitmann01/ticket/037-15-noscript](https://github.com/kanitmann01/agent-desk/commit/0f1baa6)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #668 from kanitmann01/ticket/039-7-speaker-notes](https://github.com/kanitmann01/agent-desk/commit/6f115b3)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #667 from kanitmann01/ticket/038-8-plugin-grid](https://github.com/kanitmann01/agent-desk/commit/615097c)
-- 🔨 **Dec 07, 2026** — [Committed to `kanitmann01/agent-desk`: Merge pull request #666 from kanitmann01/ticket/037-10-mail-served](https://github.com/kanitmann01/agent-desk/commit/eab0820)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #136 from kanitmann01/docs/engagement-wave5](https://github.com/kanitmann01/nexuus-bot/commit/67aa429)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: docs: record D78-D81 and correct the #40/#42 contracts](https://github.com/kanitmann01/nexuus-bot/commit/885b35c)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #134 from kanitmann01/docs/engagement-wave4](https://github.com/kanitmann01/nexuus-bot/commit/a5822ac)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #132 from kanitmann01/ticket/39-ask-streaming](https://github.com/kanitmann01/nexuus-bot/commit/32dc2f0)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: docs: record D71-D77 and refresh todos after #38/#39](https://github.com/kanitmann01/nexuus-bot/commit/cea632c)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #131 from kanitmann01/ticket/38-brief-e2e](https://github.com/kanitmann01/nexuus-bot/commit/693b7dc)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: test: #39 re-review probes (service deadlines, seam, ledger, packaged ask)](https://github.com/kanitmann01/nexuus-bot/commit/6f302a8)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix: service-owned deadlines, D66 byte counts and origin-only ledger (#39)](https://github.com/kanitmann01/nexuus-bot/commit/136b652)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: test: pin the update error-code block instead of the tail (#39)](https://github.com/kanitmann01/nexuus-bot/commit/0ecaf1d)
+- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: test: amend the #39 verifier probes for origin-only and byte columns](https://github.com/kanitmann01/nexuus-bot/commit/9e444b4)
 
-*Last updated: 2026-12-08 00:06 UTC*
+*Last updated: 2026-12-09 00:06 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
