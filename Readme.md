@@ -122,18 +122,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #136 from kanitmann01/docs/engagement-wave5](https://github.com/kanitmann01/nexuus-bot/commit/67aa429)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: docs: record D78-D81 and correct the #40/#42 contracts](https://github.com/kanitmann01/nexuus-bot/commit/885b35c)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #134 from kanitmann01/docs/engagement-wave4](https://github.com/kanitmann01/nexuus-bot/commit/a5822ac)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #132 from kanitmann01/ticket/39-ask-streaming](https://github.com/kanitmann01/nexuus-bot/commit/32dc2f0)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: docs: record D71-D77 and refresh todos after #38/#39](https://github.com/kanitmann01/nexuus-bot/commit/cea632c)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #131 from kanitmann01/ticket/38-brief-e2e](https://github.com/kanitmann01/nexuus-bot/commit/693b7dc)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: test: #39 re-review probes (service deadlines, seam, ledger, packaged ask)](https://github.com/kanitmann01/nexuus-bot/commit/6f302a8)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix: service-owned deadlines, D66 byte counts and origin-only ledger (#39)](https://github.com/kanitmann01/nexuus-bot/commit/136b652)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: test: pin the update error-code block instead of the tail (#39)](https://github.com/kanitmann01/nexuus-bot/commit/0ecaf1d)
-- 🔨 **Dec 08, 2026** — [Committed to `kanitmann01/nexuus-bot`: test: amend the #39 verifier probes for origin-only and byte columns](https://github.com/kanitmann01/nexuus-bot/commit/9e444b4)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(studio): Studio stores over typed IPC (#72) (#181)](https://github.com/kanitmann01/nexuus-bot/commit/ed2e53b)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #180 from kanitmann01/chore/cut-gates](https://github.com/kanitmann01/nexuus-bot/commit/8a964a8)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(licences): fail the gate on missing licence text and ship a first-party lazy-val (#179)](https://github.com/kanitmann01/nexuus-bot/commit/1486a35)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Stop retaining successful CI evidence uploads](https://github.com/kanitmann01/nexuus-bot/commit/1842361)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Remove redundant review and face parity tests](https://github.com/kanitmann01/nexuus-bot/commit/cdbaefb)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Remove comparison and docstring gates; add node types to web config](https://github.com/kanitmann01/nexuus-bot/commit/a4b67dc)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(renderer): add endpoint selection screen (#177)](https://github.com/kanitmann01/nexuus-bot/commit/54c6fb0)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #176 from kanitmann01/chore/lazy-val-decision](https://github.com/kanitmann01/nexuus-bot/commit/2e5579c)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: chore(licences): record the owner decision on lazy-val](https://github.com/kanitmann01/nexuus-bot/commit/a9e0cd3)
+- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #175 from kanitmann01/ticket/64-platform-record](https://github.com/kanitmann01/nexuus-bot/commit/e6d2bfb)
 
-*Last updated: 2026-12-09 00:06 UTC*
+*Last updated: 2026-12-10 00:07 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
