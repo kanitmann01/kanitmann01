@@ -122,18 +122,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(studio): Studio stores over typed IPC (#72) (#181)](https://github.com/kanitmann01/nexuus-bot/commit/ed2e53b)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #180 from kanitmann01/chore/cut-gates](https://github.com/kanitmann01/nexuus-bot/commit/8a964a8)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(licences): fail the gate on missing licence text and ship a first-party lazy-val (#179)](https://github.com/kanitmann01/nexuus-bot/commit/1486a35)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Stop retaining successful CI evidence uploads](https://github.com/kanitmann01/nexuus-bot/commit/1842361)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Remove redundant review and face parity tests](https://github.com/kanitmann01/nexuus-bot/commit/cdbaefb)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Remove comparison and docstring gates; add node types to web config](https://github.com/kanitmann01/nexuus-bot/commit/a4b67dc)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(renderer): add endpoint selection screen (#177)](https://github.com/kanitmann01/nexuus-bot/commit/54c6fb0)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #176 from kanitmann01/chore/lazy-val-decision](https://github.com/kanitmann01/nexuus-bot/commit/2e5579c)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: chore(licences): record the owner decision on lazy-val](https://github.com/kanitmann01/nexuus-bot/commit/a9e0cd3)
-- 🔨 **Dec 09, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #175 from kanitmann01/ticket/64-platform-record](https://github.com/kanitmann01/nexuus-bot/commit/e6d2bfb)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(desk): show blocked at rest from a desk health signal (#252)](https://github.com/kanitmann01/nexuus-bot/commit/3ceb16c)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(onboarding): record the local setup funnel and export it from settings (#253)](https://github.com/kanitmann01/nexuus-bot/commit/e1729ed)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #251 from kanitmann01/fix/opencode-go-session](https://github.com/kanitmann01/nexuus-bot/commit/3903f0d)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(model): route through OpenCode's Go gateway with its session header](https://github.com/kanitmann01/nexuus-bot/commit/32e35cb)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(renderer): re-measure an open tooltip on ancestor scroll (#249)](https://github.com/kanitmann01/nexuus-bot/commit/d5ea354)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(renderer): pass the console opener to EndpointView in the tooltip test (#250)](https://github.com/kanitmann01/nexuus-bot/commit/780374b)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(settings): add provider key guidance and console links in EndpointView (#242)](https://github.com/kanitmann01/nexuus-bot/commit/5778dbf)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(renderer): add token-only Tooltip and HintMark across rail, settings, and desk (#244)](https://github.com/kanitmann01/nexuus-bot/commit/8e1b13e)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(workbook): stop the delta channel from advancing the brief baseline (#248)](https://github.com/kanitmann01/nexuus-bot/commit/5decb14)
+- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(release): prove the portable no-install launch (#247)](https://github.com/kanitmann01/nexuus-bot/commit/d018766)
 
-*Last updated: 2026-12-10 00:07 UTC*
+*Last updated: 2026-12-11 00:08 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
