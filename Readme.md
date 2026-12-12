@@ -111,7 +111,7 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 100 commits
+- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 100 commits
 <!-- COMMITS_END -->
 
 ---
@@ -122,18 +122,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(desk): show blocked at rest from a desk health signal (#252)](https://github.com/kanitmann01/nexuus-bot/commit/3ceb16c)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(onboarding): record the local setup funnel and export it from settings (#253)](https://github.com/kanitmann01/nexuus-bot/commit/e1729ed)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #251 from kanitmann01/fix/opencode-go-session](https://github.com/kanitmann01/nexuus-bot/commit/3903f0d)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(model): route through OpenCode's Go gateway with its session header](https://github.com/kanitmann01/nexuus-bot/commit/32e35cb)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(renderer): re-measure an open tooltip on ancestor scroll (#249)](https://github.com/kanitmann01/nexuus-bot/commit/d5ea354)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(renderer): pass the console opener to EndpointView in the tooltip test (#250)](https://github.com/kanitmann01/nexuus-bot/commit/780374b)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(settings): add provider key guidance and console links in EndpointView (#242)](https://github.com/kanitmann01/nexuus-bot/commit/5778dbf)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(renderer): add token-only Tooltip and HintMark across rail, settings, and desk (#244)](https://github.com/kanitmann01/nexuus-bot/commit/8e1b13e)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: fix(workbook): stop the delta channel from advancing the brief baseline (#248)](https://github.com/kanitmann01/nexuus-bot/commit/5decb14)
-- 🔨 **Dec 10, 2026** — [Committed to `kanitmann01/nexuus-bot`: feat(release): prove the portable no-install launch (#247)](https://github.com/kanitmann01/nexuus-bot/commit/d018766)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: give the document links short accessible names](https://github.com/kanitmann01/port-atlas/commit/cc0dce2)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: make three statements on the landing page precise](https://github.com/kanitmann01/port-atlas/commit/ecfaa5e)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: add the GitHub Pages landing page](https://github.com/kanitmann01/port-atlas/commit/df1cf6d)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: test(extract): keep the target test file under the 800 line rule](https://github.com/kanitmann01/port-atlas/commit/db37735)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: test(console): complete the status fixture for the shared counts](https://github.com/kanitmann01/port-atlas/commit/780be47)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: restate D9 from what the screen walk does](https://github.com/kanitmann01/port-atlas/commit/74d7054)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: test(extract): pin the target setting edge to its exact file id](https://github.com/kanitmann01/port-atlas/commit/0fd866e)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): report a screen component that is neither imported nor declared](https://github.com/kanitmann01/port-atlas/commit/d021ced)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs(decisions): relate the shared repository value to the role-fixed names](https://github.com/kanitmann01/port-atlas/commit/f015374)
+- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): never cite a fenced example in a doc comment](https://github.com/kanitmann01/port-atlas/commit/b800032)
 
-*Last updated: 2026-12-11 00:08 UTC*
+*Last updated: 2026-12-12 00:07 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
