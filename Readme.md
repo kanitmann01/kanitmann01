@@ -122,18 +122,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: give the document links short accessible names](https://github.com/kanitmann01/port-atlas/commit/cc0dce2)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: make three statements on the landing page precise](https://github.com/kanitmann01/port-atlas/commit/ecfaa5e)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: add the GitHub Pages landing page](https://github.com/kanitmann01/port-atlas/commit/df1cf6d)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: test(extract): keep the target test file under the 800 line rule](https://github.com/kanitmann01/port-atlas/commit/db37735)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: test(console): complete the status fixture for the shared counts](https://github.com/kanitmann01/port-atlas/commit/780be47)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs: restate D9 from what the screen walk does](https://github.com/kanitmann01/port-atlas/commit/74d7054)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: test(extract): pin the target setting edge to its exact file id](https://github.com/kanitmann01/port-atlas/commit/0fd866e)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): report a screen component that is neither imported nor declared](https://github.com/kanitmann01/port-atlas/commit/d021ced)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: docs(decisions): relate the shared repository value to the role-fixed names](https://github.com/kanitmann01/port-atlas/commit/f015374)
-- 🔨 **Dec 11, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): never cite a fenced example in a doc comment](https://github.com/kanitmann01/port-atlas/commit/b800032)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #61 from kanitmann01/refactor/cli-commands-split](https://github.com/kanitmann01/port-atlas/commit/6060663)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: refactor(cli): split commands.ts into a commands/ package](https://github.com/kanitmann01/port-atlas/commit/4bef5e8)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #60 from kanitmann01/fix/55-overlay-tab-trap](https://github.com/kanitmann01/port-atlas/commit/5d07abb)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #59 from kanitmann01/fix/57-slice-report-counters](https://github.com/kanitmann01/port-atlas/commit/ed97b98)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: fix(kit): trap Tab in the dialog from anywhere and skip hidden focusables](https://github.com/kanitmann01/port-atlas/commit/2923a7b)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): keep slice report cut counters exact across collapse](https://github.com/kanitmann01/port-atlas/commit/ede5ff2)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #58 from kanitmann01/fix/flows-placeholder-copy](https://github.com/kanitmann01/port-atlas/commit/5c6099b)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #54 from kanitmann01/fix/11-slice-planning](https://github.com/kanitmann01/port-atlas/commit/cd83b80)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #49 from kanitmann01/ticket/10-documented-flows](https://github.com/kanitmann01/port-atlas/commit/14280a4)
+- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: fix(console): stop asserting emptiness in the Flows placeholder copy](https://github.com/kanitmann01/port-atlas/commit/10f5cc5)
 
-*Last updated: 2026-12-12 00:07 UTC*
+*Last updated: 2026-12-13 00:08 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
