@@ -111,7 +111,8 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 100 commits
+- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 94 commits
+- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 6 commits
 <!-- COMMITS_END -->
 
 ---
@@ -122,18 +123,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #61 from kanitmann01/refactor/cli-commands-split](https://github.com/kanitmann01/port-atlas/commit/6060663)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: refactor(cli): split commands.ts into a commands/ package](https://github.com/kanitmann01/port-atlas/commit/4bef5e8)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #60 from kanitmann01/fix/55-overlay-tab-trap](https://github.com/kanitmann01/port-atlas/commit/5d07abb)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #59 from kanitmann01/fix/57-slice-report-counters](https://github.com/kanitmann01/port-atlas/commit/ed97b98)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: fix(kit): trap Tab in the dialog from anywhere and skip hidden focusables](https://github.com/kanitmann01/port-atlas/commit/2923a7b)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): keep slice report cut counters exact across collapse](https://github.com/kanitmann01/port-atlas/commit/ede5ff2)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #58 from kanitmann01/fix/flows-placeholder-copy](https://github.com/kanitmann01/port-atlas/commit/5c6099b)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #54 from kanitmann01/fix/11-slice-planning](https://github.com/kanitmann01/port-atlas/commit/cd83b80)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: Merge pull request #49 from kanitmann01/ticket/10-documented-flows](https://github.com/kanitmann01/port-atlas/commit/14280a4)
-- 🔨 **Dec 12, 2026** — [Committed to `kanitmann01/port-atlas`: fix(console): stop asserting emptiness in the Flows placeholder copy](https://github.com/kanitmann01/port-atlas/commit/10f5cc5)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #265 from kanitmann01/ticket/256-ledger-text](https://github.com/kanitmann01/nexuus-bot/commit/c391075)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #262 from kanitmann01/ticket/257-agent-tools](https://github.com/kanitmann01/nexuus-bot/commit/a6a218d)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: test(evals): pin reflection-drops-it to the skill name and id](https://github.com/kanitmann01/nexuus-bot/commit/7326fb7)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: docs(ledger): correct spec-40 ledger text claim (#256)](https://github.com/kanitmann01/nexuus-bot/commit/353db6f)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #263 from kanitmann01/ticket/255-calendar-picker](https://github.com/kanitmann01/nexuus-bot/commit/7cbb979)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #261 from kanitmann01/ticket/259-update-feed](https://github.com/kanitmann01/nexuus-bot/commit/942d1a6)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): list real node ids in mining and mapping slice bundles](https://github.com/kanitmann01/port-atlas/commit/bdbb711)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: feat(cli): wire atlas run advisor scoped to one item](https://github.com/kanitmann01/port-atlas/commit/586d8a6)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: test(console): synchronise grid keyboard focus assertion](https://github.com/kanitmann01/port-atlas/commit/54f8ee4)
+- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: docs: add vision authority and point entry documents at it](https://github.com/kanitmann01/port-atlas/commit/518882e)
 
-*Last updated: 2026-12-13 00:08 UTC*
+*Last updated: 2026-12-14 00:08 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
