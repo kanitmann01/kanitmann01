@@ -111,8 +111,8 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 94 commits
-- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 6 commits
+- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 58 commits
+- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 42 commits
 <!-- COMMITS_END -->
 
 ---
@@ -123,18 +123,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #265 from kanitmann01/ticket/256-ledger-text](https://github.com/kanitmann01/nexuus-bot/commit/c391075)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #262 from kanitmann01/ticket/257-agent-tools](https://github.com/kanitmann01/nexuus-bot/commit/a6a218d)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: test(evals): pin reflection-drops-it to the skill name and id](https://github.com/kanitmann01/nexuus-bot/commit/7326fb7)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: docs(ledger): correct spec-40 ledger text claim (#256)](https://github.com/kanitmann01/nexuus-bot/commit/353db6f)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #263 from kanitmann01/ticket/255-calendar-picker](https://github.com/kanitmann01/nexuus-bot/commit/7cbb979)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/nexuus-bot`: Merge pull request #261 from kanitmann01/ticket/259-update-feed](https://github.com/kanitmann01/nexuus-bot/commit/942d1a6)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): list real node ids in mining and mapping slice bundles](https://github.com/kanitmann01/port-atlas/commit/bdbb711)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: feat(cli): wire atlas run advisor scoped to one item](https://github.com/kanitmann01/port-atlas/commit/586d8a6)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: test(console): synchronise grid keyboard focus assertion](https://github.com/kanitmann01/port-atlas/commit/54f8ee4)
-- 🔨 **Dec 13, 2026** — [Committed to `kanitmann01/port-atlas`: docs: add vision authority and point entry documents at it](https://github.com/kanitmann01/port-atlas/commit/518882e)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): keep dotted selector reads around scoped closure names](https://github.com/kanitmann01/port-atlas/commit/6755b9c)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): cap merged warnings across slice attempts](https://github.com/kanitmann01/port-atlas/commit/799e9bc)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: docs: align Tier 3 and promote release notes](https://github.com/kanitmann01/port-atlas/commit/ac63324)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): scope Go closures and preserve function-typed declarations](https://github.com/kanitmann01/port-atlas/commit/1422a4f)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(porting): keep non-ASCII diff stat paths unquoted](https://github.com/kanitmann01/port-atlas/commit/0040e89)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): share bounded warning collection across runner paths](https://github.com/kanitmann01/port-atlas/commit/efa585c)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(console): refresh rail counts and open node focus deep links](https://github.com/kanitmann01/port-atlas/commit/99d7c17)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): harden Go Tier 3 typed vars, literals, closures and local types](https://github.com/kanitmann01/port-atlas/commit/e07c2f1)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(porting): report release skips and parse non-ASCII paths exactly](https://github.com/kanitmann01/port-atlas/commit/37fdb57)
+- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): cap stored and emitted CLI stream warnings](https://github.com/kanitmann01/port-atlas/commit/125f645)
 
-*Last updated: 2026-12-14 00:08 UTC*
+*Last updated: 2026-12-15 00:08 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
