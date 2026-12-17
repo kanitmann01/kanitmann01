@@ -111,8 +111,9 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 
 ### Active Repositories
 
-- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 58 commits
-- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 42 commits
+- [kanitmann01/port-atlas](https://github.com/kanitmann01/port-atlas) — 59 commits
+- [kanitmann01/nexuus-bot](https://github.com/kanitmann01/nexuus-bot) — 40 commits
+- [kanitmann01/profile-kanitmann](https://github.com/kanitmann01/profile-kanitmann) — 1 commit
 <!-- COMMITS_END -->
 
 ---
@@ -123,18 +124,18 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
+- 🔨 **Dec 16, 2026** — [Committed to `kanitmann01/port-atlas`: fix(mapping): refuse proposals left incomplete by drops](https://github.com/kanitmann01/port-atlas/commit/65236ea)
+- 🔨 **Dec 16, 2026** — [Committed to `kanitmann01/port-atlas`: test(mapping): cover complete-tier answers and historical reads](https://github.com/kanitmann01/port-atlas/commit/d90e023)
+- 🔨 **Dec 16, 2026** — [Committed to `kanitmann01/port-atlas`: feat(mapping): require all four tiers in new mapping answers](https://github.com/kanitmann01/port-atlas/commit/0676263)
+- 🔨 **Dec 16, 2026** — [Committed to `kanitmann01/port-atlas`: fix(criteria): record explicit by as event actor for criteria writes](https://github.com/kanitmann01/port-atlas/commit/62fb9b2)
+- 🔨 **Dec 16, 2026** — [Committed to `kanitmann01/profile-kanitmann`: feat(content): update portfolio for FDE role, Momentuum Blue, and 2026 certs](https://github.com/kanitmann01/profile-kanitmann/commit/8d2713b)
+- 🚀 **Dec 16, 2026** — [Updated `kanitmann01/profile-kanitmann`: feat(content): update portfolio for FDE role, Momentuum Blue, and 2026 certs](https://github.com/kanitmann01/profile-kanitmann/commit/8d2713b42f18f625328c698c48f487253951c63c)
 - 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): keep dotted selector reads around scoped closure names](https://github.com/kanitmann01/port-atlas/commit/6755b9c)
 - 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): cap merged warnings across slice attempts](https://github.com/kanitmann01/port-atlas/commit/799e9bc)
 - 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: docs: align Tier 3 and promote release notes](https://github.com/kanitmann01/port-atlas/commit/ac63324)
 - 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): scope Go closures and preserve function-typed declarations](https://github.com/kanitmann01/port-atlas/commit/1422a4f)
-- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(porting): keep non-ASCII diff stat paths unquoted](https://github.com/kanitmann01/port-atlas/commit/0040e89)
-- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): share bounded warning collection across runner paths](https://github.com/kanitmann01/port-atlas/commit/efa585c)
-- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(console): refresh rail counts and open node focus deep links](https://github.com/kanitmann01/port-atlas/commit/99d7c17)
-- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(extract): harden Go Tier 3 typed vars, literals, closures and local types](https://github.com/kanitmann01/port-atlas/commit/e07c2f1)
-- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(porting): report release skips and parse non-ASCII paths exactly](https://github.com/kanitmann01/port-atlas/commit/37fdb57)
-- 🔨 **Dec 14, 2026** — [Committed to `kanitmann01/port-atlas`: fix(swarm): cap stored and emitted CLI stream warnings](https://github.com/kanitmann01/port-atlas/commit/125f645)
 
-*Last updated: 2026-12-16 00:07 UTC*
+*Last updated: 2026-12-17 00:05 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
