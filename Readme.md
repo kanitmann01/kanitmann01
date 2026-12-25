@@ -123,18 +123,9 @@ Seven articles in total at [kanitmann.com/articles](https://kanitmann.com/articl
 <!-- ACTIVITY_START -->
 ## ⚡ Recent Activity
 
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: docs(reference): disclose manual validation rework path](https://github.com/kanitmann01/port-atlas/commit/4897b2f)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: test(validation): cover rework and reanchor refusals](https://github.com/kanitmann01/port-atlas/commit/8c87ffc)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: fix(validation): require configured validation identity for reanchor](https://github.com/kanitmann01/port-atlas/commit/470f3fd)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: fix(validation): isolate outcome scanning by workspace classification](https://github.com/kanitmann01/port-atlas/commit/10df268)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: fix(validation): contain rework worktrees and validate run ids](https://github.com/kanitmann01/port-atlas/commit/1158e9f)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: fix(cli): register patch value flag for run rework](https://github.com/kanitmann01/port-atlas/commit/23efc5d)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: feat(validation): add validation rework and proof reanchor tasks](https://github.com/kanitmann01/port-atlas/commit/b0337fa)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: docs(reference): keep conflict wording exact](https://github.com/kanitmann01/port-atlas/commit/de28ec3)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: fix(discovery): ignore grouped Go fields in package symbols](https://github.com/kanitmann01/port-atlas/commit/c965726)
-- 🔨 **Dec 17, 2026** — [Committed to `kanitmann01/port-atlas`: fix(validation): pass git identity to validation merge](https://github.com/kanitmann01/port-atlas/commit/d40659e)
+No recent activity to show.
 
-*Last updated: 2026-12-24 00:06 UTC*
+*Last updated: 2026-12-25 00:06 UTC*
 <!-- ACTIVITY_END -->
 
 </details>
